@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Results</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h2>Results from: {{ url }}</h2>
+  <a href="/">🔙 Back</a>
+  <table>
+    <thead>
+      <tr>
+        <th>Hotel Name</th>
+        <th>Price</th>
+        <th>Rating</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for h in hotels %}
+      <tr>
+        <td>{{ h.name }}</td>
+        <td>{{ h.price }}</td>
+        <td>{{ h.rating }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</body>
+</html>
