@@ -24,9 +24,7 @@ logging.basicConfig(
 )
 
 # Proxy configuration
-PROXY_SERVERS = ["gw.dataimpulse.com:10000"]
-PROXY_USERNAME = "11de131690b3fdc7ba16__cr.in"
-PROXY_PASSWORD = "e3e7d1a8f82bd8e3"
+
 
 # Global locks for thread safety
 print_lock = Lock()
